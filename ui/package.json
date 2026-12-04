@@ -16,7 +16,7 @@
     "@types/three": "^0.150.1",
     "autoprefixer": "^10.4.7",
     "magic-string": "^0.30.0",
-    "postcss": "^8.4.38",
+    "postcss": "^8.5.34",
     "svelte": "^3.59.2",
     "svelte-check": "^2.7.2",
     "svelte-preprocess": "^4.10.7",
